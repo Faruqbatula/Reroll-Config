@@ -1,1 +1,1 @@
-{"rollout": {"mode": "experiment", "levelsPercent": 50}, "experimentStart": "2026-10-10"}
+{"rollout": {"mode": "experiment", "levelsPercent": 0}, "experimentStart": "2026-10-10"}
